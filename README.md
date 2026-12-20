@@ -2,7 +2,7 @@
 
 **Data analyst and M.S. Data Science candidate (AI concentration) at Northwestern University**, based in Chicago.
 
-I turn messy operational data into reporting people actually use: Power BI dashboards, SQL pipelines, CRM migrations, and lately NLP and LLM evaluation.**.
+I turn messy operational data into reporting people actually use: Power BI dashboards, SQL pipelines, CRM migrations, and lately NLP and LLM evaluation.
 
 📫 [LinkedIn](https://linkedin.com/in/rajan-patel-608005228) · [Email](mailto:Rpatel9877@gmail.com) · Open to data analyst, BI, and ML-adjacent roles
 
@@ -68,6 +68,5 @@ Classified **182,680 CFPB complaint narratives** into six FDCPA-aligned categori
 - **Digital Data Analyst**, Mandarich Law Group: Power BI and DAX reporting on legal operations data
 - **Commercial Data Analyst**, Stericycle: led Salesforce data migration (+92% data accuracy)
 - **Data Analyst**, City of Rockford: built a Flask / Plotly Dash web app for city stakeholders
-- **Region 1 Planning Council**
 
-🎓 M.S. Data Science, Northwestern University (Dec 2026) · B.S. Biological Sciences, Math minor, University of Illinois Chicago
+🎓 M.S. Data Science, AI Concentration, Northwestern University (Dec 2026) · B.S. Biological Sciences, Math minor, University of Illinois Chicago
