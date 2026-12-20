@@ -2,7 +2,7 @@
 
 **Data analyst and M.S. Data Science candidate (AI concentration) at Northwestern University**, based in Chicago.
 
-I turn messy operational data into reporting people actually use: Power BI dashboards, SQL pipelines, CRM migrations, and lately NLP and LLM evaluation. At Stericycle I led a Salesforce data migration that **improved data accuracy by 92%**.
+I turn messy operational data into reporting people actually use: Power BI dashboards, SQL pipelines, CRM migrations, and lately NLP and LLM evaluation.**.
 
 📫 [LinkedIn](https://linkedin.com/in/rajan-patel-608005228) · [Email](mailto:Rpatel9877@gmail.com) · Open to data analyst, BI, and ML-adjacent roles
 
