@@ -1,6 +1,6 @@
 # Hi, I'm Rajan 👋
 
-**Data analyst and M.S. Data Science candidate (AI concentration) at Northwestern University**, based in Chicago.
+**Data Scientist and M.S. Data Science candidate (AI concentration) at Northwestern University**, based in Chicago.
 
 I turn messy operational data into reporting people actually use: Power BI dashboards, SQL pipelines, CRM migrations, and lately NLP and LLM evaluation.
 
